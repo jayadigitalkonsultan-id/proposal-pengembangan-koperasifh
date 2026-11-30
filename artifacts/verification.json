@@ -1,0 +1,202 @@
+{
+  "screen": {
+    "pages": [
+      {
+        "id": "cover",
+        "contentBottom": 928,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "daftar-isi",
+        "contentBottom": 861,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "pendahuluan",
+        "contentBottom": 841,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "gambaran",
+        "contentBottom": 926,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "modul-administrasi",
+        "contentBottom": 884,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "modul-pinjaman",
+        "contentBottom": 824,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "keunggulan-bunga",
+        "contentBottom": 931,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "migrasi",
+        "contentBottom": 955,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "laporan-keamanan",
+        "contentBottom": 808,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "arsitektur",
+        "contentBottom": 872,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "tahapan",
+        "contentBottom": 885,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "roadmap",
+        "contentBottom": 775,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "biaya",
+        "contentBottom": 1054,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "dukungan",
+        "contentBottom": 986,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "penutup",
+        "contentBottom": 929,
+        "footerTop": 1063,
+        "overflow": false
+      }
+    ],
+    "images": true,
+    "badAnchors": [],
+    "staleContent": false
+  },
+  "print": {
+    "pages": [
+      {
+        "id": "cover",
+        "contentBottom": 928,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "daftar-isi",
+        "contentBottom": 861,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "pendahuluan",
+        "contentBottom": 841,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "gambaran",
+        "contentBottom": 926,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "modul-administrasi",
+        "contentBottom": 884,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "modul-pinjaman",
+        "contentBottom": 824,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "keunggulan-bunga",
+        "contentBottom": 931,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "migrasi",
+        "contentBottom": 955,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "laporan-keamanan",
+        "contentBottom": 808,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "arsitektur",
+        "contentBottom": 872,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "tahapan",
+        "contentBottom": 885,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "roadmap",
+        "contentBottom": 776,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "biaya",
+        "contentBottom": 1054,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "dukungan",
+        "contentBottom": 986,
+        "footerTop": 1063,
+        "overflow": false
+      },
+      {
+        "id": "penutup",
+        "contentBottom": 929,
+        "footerTop": 1063,
+        "overflow": false
+      }
+    ],
+    "images": true,
+    "badAnchors": [],
+    "staleContent": false
+  },
+  "mobileNoOverflow": true,
+  "relativeAssets": 20,
+  "pdfPages": 15,
+  "a4": true,
+  "printButton": true,
+  "consoleErrors": []
+}

@@ -1,5 +1,15 @@
-# Object file
+# Existing repository rules
 *.o
-
-# Ada Library Information
 *.ali
+
+node_modules/
+.tools/
+.env
+.env.*
+!.env.example
+*.log
+artifacts/*
+!artifacts/visual-assets.json
+!artifacts/verification.json
+!artifacts/web-verification.json
+!artifacts/web-desktop.png

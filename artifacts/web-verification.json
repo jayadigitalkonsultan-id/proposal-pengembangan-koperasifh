@@ -1,0 +1,33 @@
+{
+  "desktop": {
+    "noOverflow": true,
+    "images": true,
+    "brokenAnchors": [],
+    "title": "Koperasi FHUP.",
+    "sections": 13
+  },
+  "mobile": {
+    "noOverflow": true,
+    "images": true,
+    "brokenAnchors": [],
+    "title": "Koperasi FHUP.",
+    "sections": 13
+  },
+  "tablet": {
+    "noOverflow": true,
+    "images": true,
+    "brokenAnchors": [],
+    "title": "Koperasi FHUP.",
+    "sections": 13
+  },
+  "laptop": {
+    "noOverflow": true,
+    "images": true,
+    "brokenAnchors": [],
+    "title": "Koperasi FHUP.",
+    "sections": 13
+  },
+  "mobileMenu": true,
+  "relativeLinks": true,
+  "consoleErrors": []
+}

@@ -1,0 +1,7 @@
+{
+  "name": "proposal-koperasi-fh-jdk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"build": "node tools/build.mjs", "verify:web": "node tools/verify-web.mjs", "verify:print": "node tools/verify.mjs"}
+}
